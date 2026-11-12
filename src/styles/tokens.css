@@ -1,0 +1,45 @@
+:root {
+  --paper: #f3eee6;
+  --ink: #1c1712;
+  --mute: #5c564c;
+  --line: #ddd4c6;
+  --accent: #d85a32;
+  --accent-ink: #8d3116;
+  --highlight: #e9e1d4;
+  --surface: #faf6f0;
+  --glow: rgba(216, 90, 50, 0.16);
+  --display: "Fraunces Variable", "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+  --sans: "Outfit Variable", "Avenir Next", "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", "SFMono-Regular", ui-monospace, Menlo, Consolas, monospace;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  color-scheme: light;
+  background: var(--paper);
+}
+
+:root[data-theme="dark"] {
+  --paper: #141210;
+  --ink: #f4efe6;
+  --mute: #b7aea3;
+  --line: #322e28;
+  --accent: #f0a27f;
+  --accent-ink: #f6c7ad;
+  --highlight: #1e1b17;
+  --surface: #1c1916;
+  --glow: rgba(240, 162, 127, 0.07);
+  color-scheme: dark;
+  background: var(--paper);
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --mute: #3f382f;
+    --line: #1c1712;
+    --accent-ink: #6e220c;
+  }
+
+  :root[data-theme="dark"] {
+    --mute: #f4efe6;
+    --line: #f4efe6;
+    --accent-ink: #ffe7d6;
+  }
+}
