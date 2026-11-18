@@ -1,0 +1,35 @@
+@keyframes rise {
+  from {
+    transform: translateY(1.15rem);
+  }
+
+  to {
+    transform: none;
+  }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 42%;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal,
+  .nav.is-open {
+    animation: none;
+  }
+
+  .text-link:hover .arrow,
+  .skill-group li:hover {
+    transform: none;
+  }
+}
