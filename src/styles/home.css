@@ -497,7 +497,7 @@
 
   .hero-role {
     writing-mode: vertical-rl;
-    align-self: stretch;
+    align-self: center;
     font-family: var(--mono);
     font-size: 0.72rem;
     font-style: normal;
