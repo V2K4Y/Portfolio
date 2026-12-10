@@ -11,11 +11,11 @@ function formatTime(date = new Date()) {
 }
 
 export function Clock() {
-  const [time, setTime] = useState(formatTime);
+  const [now, setNow] = useState(() => new Date());
 
   useEffect(() => {
     let id = 0;
-    const tick = () => setTime(formatTime());
+    const tick = () => setNow(new Date());
     const start = () => {
       tick();
       id = window.setInterval(tick, 1000);
@@ -37,7 +37,7 @@ export function Clock() {
   return (
     <p className="clock">
       <span className="sr-only">India Standard Time </span>
-      <time dateTime={time}>{time}</time>
+      <time dateTime={now.toISOString()}>{formatTime(now)}</time>
       <span aria-hidden="true"> IST</span>
     </p>
   );
