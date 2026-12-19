@@ -2,12 +2,100 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/src/assets/logo-1.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title> Vivek | Portfolio </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vivek Kumar Yadav — Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Vivek Kumar Yadav is a full stack software engineer building scalable web applications and backend services with React.js, Next.js, Node.js, TypeScript, Python, REST APIs, and relational databases."
+    />
+    <meta name="author" content="Vivek Kumar Yadav" />
+    <meta name="theme-color" content="#f3eee6" />
+    <meta property="og:title" content="Vivek Kumar Yadav — Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Full stack software engineer. React.js, Next.js, Node.js, TypeScript, and production systems."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://vivek24.netlify.app/" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="https://vivek24.netlify.app/" />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var theme =
+            stored === "light" || stored === "dark"
+              ? stored
+              : window.matchMedia("(prefers-color-scheme: dark)").matches
+                ? "dark"
+                : "light";
+          var root = document.documentElement;
+          root.setAttribute("data-theme", theme);
+          root.style.colorScheme = theme;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", theme === "dark" ? "#141210" : "#f3eee6");
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Vivek Kumar Yadav",
+        "jobTitle": "Full Stack Developer",
+        "email": "mailto:vivekkumar024y@gmail.com",
+        "telephone": "+91-7350454114",
+        "url": "https://vivek24.netlify.app/",
+        "sameAs": [
+          "https://linkedin.com/in/vivekkumar024/",
+          "https://github.com/V2K4Y"
+        ],
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Ajay Kumar Garg Engineering College"
+          }
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Infobay.ai"
+        },
+        "workLocation": {
+          "@type": "Place",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Lucknow",
+            "addressRegion": "UP",
+            "addressCountry": "IN"
+          }
+        }
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <noscript>
+      <div style="max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem; font-family: Georgia, serif; line-height: 1.5">
+        <p style="letter-spacing: 0.14em; text-transform: uppercase; font-family: ui-monospace, monospace; font-size: 0.75rem">
+          Full Stack Developer
+        </p>
+        <h1 style="font-weight: 500; font-size: 2.5rem; letter-spacing: -0.03em">Vivek Kumar Yadav</h1>
+        <p>
+          Full Stack Software Engineer with 3+ years of experience building scalable web applications and
+          backend services using React.js, Next.js, Node.js, TypeScript, Python, REST APIs, and relational
+          databases.
+        </p>
+        <p>
+          <a href="mailto:vivekkumar024y@gmail.com">vivekkumar024y@gmail.com</a><br />
+          <a href="tel:+917350454114">7350454114</a><br />
+          <a href="https://github.com/V2K4Y">GitHub</a><br />
+          <a href="https://linkedin.com/in/vivekkumar024/">LinkedIn</a>
+        </p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
